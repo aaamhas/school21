@@ -40,8 +40,8 @@
     </tr>
     <tr>
       <td align="center"><a href="DS_Bootcamp/DS_Bootcamp_Part2/">Часть 2</a></td>
-      <td>—</td>
-      <td>—</td>
+      <td><a href="DS_Bootcamp/DS_Bootcamp_Part2/DSB7_Pandas/">DSB7 · Pandas</a></td>
+      <td>DataFrame, предобработка, объединение таблиц и оптимизация Pandas</td>
     </tr>
   </tbody>
 </table>
