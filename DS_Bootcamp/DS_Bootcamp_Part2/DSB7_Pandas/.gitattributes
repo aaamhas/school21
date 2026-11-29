@@ -1,0 +1,4 @@
+# Preserve the original notebooks, input data, and saved results byte for byte.
+src/** -text
+datasets/** -text
+LICENSE -text
