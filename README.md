@@ -39,9 +39,13 @@
       <td>Групповой проект — анализ фильмов, оценок и тегов MovieLens</td>
     </tr>
     <tr>
-      <td align="center"><a href="DS_Bootcamp/DS_Bootcamp_Part2/">Часть 2</a></td>
+      <td rowspan="2" align="center"><a href="DS_Bootcamp/DS_Bootcamp_Part2/">Часть 2</a></td>
       <td><a href="DS_Bootcamp/DS_Bootcamp_Part2/DSB7_Pandas/">DSB7 · Pandas</a></td>
       <td>DataFrame, предобработка, объединение таблиц и оптимизация Pandas</td>
+    </tr>
+    <tr>
+      <td><a href="DS_Bootcamp/DS_Bootcamp_Part2/DSB8_SQL_Pandas/">DSB8 · SQL and Pandas</a></td>
+      <td>SQL-запросы, соединения, агрегации и анализ групп в Pandas</td>
     </tr>
   </tbody>
 </table>
