@@ -1,0 +1,3 @@
+# Preserve original notebooks and datasets byte for byte.
+src/** -text
+LICENSE -text
