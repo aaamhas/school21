@@ -1,0 +1,3 @@
+# Preserve the original notebooks and SQLite database byte for byte.
+src/** -text
+LICENSE -text
