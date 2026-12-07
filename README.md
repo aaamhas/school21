@@ -39,7 +39,7 @@
       <td>Групповой проект — анализ фильмов, оценок и тегов MovieLens</td>
     </tr>
     <tr>
-      <td rowspan="4" align="center"><a href="DS_Bootcamp/DS_Bootcamp_Part2/">Часть 2</a></td>
+      <td rowspan="5" align="center"><a href="DS_Bootcamp/DS_Bootcamp_Part2/">Часть 2</a></td>
       <td><a href="DS_Bootcamp/DS_Bootcamp_Part2/DSB7_Pandas/">DSB7 · Pandas</a></td>
       <td>DataFrame, предобработка, объединение таблиц и оптимизация Pandas</td>
     </tr>
@@ -54,6 +54,10 @@
     <tr>
       <td><a href="DS_Bootcamp/DS_Bootcamp_Part2/DSB10_Intro_to_ML/">DSB10 · Introduction to Machine Learning</a></td>
       <td>Классификация, кросс-валидация, регрессия и кластеризация</td>
+    </tr>
+    <tr>
+      <td><a href="DS_Bootcamp/DS_Bootcamp_Part2/DSB11_ML_Advanced/">DSB11 · Advanced Machine Learning</a></td>
+      <td>Регуляризация, GridSearch, метрики, ансамбли и конвейеры</td>
     </tr>
   </tbody>
 </table>
