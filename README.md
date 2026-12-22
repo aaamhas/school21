@@ -61,3 +61,9 @@
     </tr>
   </tbody>
 </table>
+
+## ML-I
+
+| Проект | Тема |
+| --- | --- |
+| [ML1 · Introduction to Machine Learning](ML-I/ML1_Introduction/) | Анализ данных аренды, подготовка признаков и регрессия стоимости |
