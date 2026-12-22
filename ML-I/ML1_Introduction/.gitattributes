@@ -1,0 +1,4 @@
+# Preserve original notebook, course materials, and license byte for byte.
+src/** -text
+materials/** -text
+LICENSE -text
