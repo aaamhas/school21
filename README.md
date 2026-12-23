@@ -67,3 +67,4 @@
 | Проект | Тема |
 | --- | --- |
 | [ML1 · Introduction to Machine Learning](ML-I/ML1_Introduction/) | Анализ данных аренды, подготовка признаков и регрессия стоимости |
+| [ML2 · Supervised Learning](ML-I/ML2_Supervised_Learning/) | Линейная регрессия, Lasso, Ridge, ElasticNet и масштабирование признаков |
